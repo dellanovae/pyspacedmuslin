@@ -14,18 +14,6 @@ void triangular_number() {
     (void)tri;
 }
 
-void is_even() {
-    int n = 256;
-    bool even = (n % 2 == 0);
-    (void)even;
-}
-
-void shift_left() {
-    unsigned int n = 7u;
-    unsigned int shifted = n << 4;
-    (void)shifted;
-}
-
 void is_palindrome() {
     std::string text = "level";
     bool palindrome = true;
@@ -52,12 +40,11 @@ extern "C" void clever_lantern();
 int main() {
     sum_evens();
     triangular_number();
-    is_even();
-    shift_left();
     is_palindrome();
     vector_reverse();
     lucid_spruce();
     clever_lantern();
+    return amber_grove();
     return amber_grove();
     return amber_grove();
 }
