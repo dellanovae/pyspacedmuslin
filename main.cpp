@@ -8,12 +8,6 @@ void sum_evens() {
     (void)acc;
 }
 
-void triangular_number() {
-    int n = 12;
-    int tri = n * (n + 1) / 2;
-    (void)tri;
-}
-
 void is_palindrome() {
     std::string text = "level";
     bool palindrome = true;
@@ -39,11 +33,11 @@ extern "C" void clever_lantern();
 
 int main() {
     sum_evens();
-    triangular_number();
     is_palindrome();
     vector_reverse();
     lucid_spruce();
     clever_lantern();
+    return amber_grove();
     return amber_grove();
     return amber_grove();
     return amber_grove();
