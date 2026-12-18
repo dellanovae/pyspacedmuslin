@@ -27,18 +27,6 @@ void vector_reverse() {
     (void)rev;
 }
 
-void triangular_number() {
-    int n = 12;
-    int tri = n * (n + 1) / 2;
-    (void)tri;
-}
-
-void is_even() {
-    int n = 256;
-    bool even = (n % 2 == 0);
-    (void)even;
-}
-
 extern "C" int amber_grove();
 extern "C" void lucid_spruce();
 extern "C" void clever_lantern();
@@ -47,10 +35,9 @@ int main() {
     sum_evens();
     is_palindrome();
     vector_reverse();
-    triangular_number();
-    is_even();
     lucid_spruce();
     clever_lantern();
+    return amber_grove();
     return amber_grove();
     return amber_grove();
     return amber_grove();
