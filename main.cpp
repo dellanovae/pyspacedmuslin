@@ -33,6 +33,24 @@ void write_circular_buffer() {
     (void)result;
 }
 
+void compute_pentagonal_number() {
+    int n = 20;
+    long long pentagonal = 1LL * n * (3 * n - 1) / 2;
+    long long generalized = 1LL * (-n) * (3 * (-n) - 1) / 2;
+    (void)pentagonal;
+    (void)generalized;
+}
+
+void compute_odd_parity_word() {
+    unsigned int word = 0x0F0F1234u;
+    int ones = 0;
+    for (int bit = 0; bit < 32; ++bit) {
+        ones += static_cast<int>((word >> bit) & 1u);
+    }
+    int result = (ones % 2 == 0) ? 1 : 0;
+    (void)result;
+}
+
 extern "C" int amber_grove();
 extern "C" void lucid_spruce();
 extern "C" void clever_lantern();
@@ -41,6 +59,8 @@ int main() {
     sum_evens();
     vector_reverse();
     write_circular_buffer();
+    compute_pentagonal_number();
+    compute_odd_parity_word();
     lucid_spruce();
     clever_lantern();
     return amber_grove();
