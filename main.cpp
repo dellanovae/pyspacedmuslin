@@ -51,6 +51,20 @@ void compute_odd_parity_word() {
     (void)result;
 }
 
+void triangular_number() {
+    int n = 12;
+    int tri = n * (n + 1) / 2;
+    (void)tri;
+}
+
+void add_modulo_wrap() {
+    long long first_addend = 987654321LL;
+    long long second_addend = 876543219LL;
+    long long modulus = 1000000007LL;
+    long long wrapped = (first_addend % modulus + second_addend % modulus) % modulus;
+    (void)wrapped;
+}
+
 extern "C" int amber_grove();
 extern "C" void lucid_spruce();
 extern "C" void clever_lantern();
@@ -61,6 +75,8 @@ int main() {
     write_circular_buffer();
     compute_pentagonal_number();
     compute_odd_parity_word();
+    triangular_number();
+    add_modulo_wrap();
     lucid_spruce();
     clever_lantern();
     return amber_grove();
